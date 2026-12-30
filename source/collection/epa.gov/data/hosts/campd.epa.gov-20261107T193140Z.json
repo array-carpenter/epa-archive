@@ -1,0 +1,57 @@
+{
+  "host": "campd.epa.gov",
+  "observed_at": "2026-11-07T19:31:40+00:00",
+  "resolved_addresses": [
+    "40.38.153.119",
+    "52.61.229.208"
+  ],
+  "connected_address": "40.38.153.119",
+  "tls_version": "TLSv1.3",
+  "cipher": "TLS_AES_128_GCM_SHA256",
+  "certificate": {
+    "subject": [
+      [
+        [
+          "commonName",
+          "campd.epa.gov"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YR1"
+        ]
+      ]
+    ],
+    "version": 3,
+    "serialNumber": "05B9733E867978B7011CAF7AC056E1202C21",
+    "notBefore": "Sep 27 00:21:07 2026 GMT",
+    "notAfter": "Dec 26 00:21:06 2026 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "campd.epa.gov"
+      ]
+    ],
+    "caIssuers": [
+      "http://yr1.i.lencr.org/"
+    ],
+    "crlDistributionPoints": [
+      "http://yr1.c.lencr.org/34.crl"
+    ]
+  }
+}

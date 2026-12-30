@@ -1,0 +1,9 @@
+Bag-Count: 2 of 4
+Bag-Group-Identifier: epa-archive
+Bag-Software-Agent: bagit.py v1.9.0 <https://github.com/LibraryOfCongress/bagit-python>
+Bagging-Date: 2026-12-22
+Contact-Email: lil@law.harvard.edu
+External-Description: Capture of the EPA Archive, including page resources, pages linked from within the archive, and pages identified from other sources: WACZs of WARCs captured from 19january2017snapshot.epa.gov, actor.epa.gov, amethyst.epa.gov, blog.epa.gov, campd.epa.gov, cdx.epa.gov, cfext.epa.gov, cfpub.epa.gov, cfpub1.epa.gov, cfpub2.epa.gov, chemview.epa.gov, cumulis.epa.gov, developer.epa.gov, drupal1.epa.gov, drupal3.epa.gov, echo.epa.gov, edg.epa.gov, emp.epa.gov, enviro.epa.gov, enviroatlas.epa.gov, enviroflash.epa.gov, epa.gov, epamap17.epa.gov, es.epa.gov, espanol.epa.gov, geodata.epa.gov, geopub.epa.gov, ghgdata.epa.gov, ghgreporting.epa.gov, gispub.epa.gov, hawkeye.epa.gov, hero.epa.gov, hill.nccr.epa.gov, iaspub.epa.gov, intranet.epa.gov, intranet.r02.epa.gov, java.epa.gov, jira.epa.gov, lists.epa.gov, mywaterway.epa.gov, nepis.epa.gov, nlquery.epa.gov, oaspub.epa.gov, ofmext.epa.gov, ofmpub.epa.gov, ordspub.epa.gov, portal.epa.gov, pubweb.epa.gov, response.epa.gov, search.epa.gov, semspub.epa.gov, snapshot.epa.gov, tcots.epa.gov, water.epa.gov, watersgeo.epa.gov, wiki.epa.gov, www2.epa.gov, yosemite.epa.gov
+External-Identifier: epa.gov
+Payload-Oxum: 2556071005.101
+Source-Organization: Library Innovation Lab

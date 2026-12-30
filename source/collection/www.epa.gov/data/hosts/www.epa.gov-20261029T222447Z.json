@@ -1,0 +1,107 @@
+{
+  "host": "www.epa.gov",
+  "observed_at": "2026-10-29T22:24:47+00:00",
+  "resolved_addresses": [
+    "18.65.238.106",
+    "18.65.238.23",
+    "18.65.238.29",
+    "18.65.238.30"
+  ],
+  "connected_address": "18.65.238.30",
+  "tls_version": "TLSv1.3",
+  "cipher": "TLS_AES_128_GCM_SHA256",
+  "certificate": {
+    "subject": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "stateOrProvinceName",
+          "District of Columbia"
+        ]
+      ],
+      [
+        [
+          "localityName",
+          "Washington"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Environmental Protection Agency"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "*.epa.gov"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "DigiCert Inc"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+        ]
+      ]
+    ],
+    "version": 3,
+    "serialNumber": "03A53A5213182CD69F18677027807BBE",
+    "notBefore": "Oct 19 00:00:00 2026 GMT",
+    "notAfter": "Apr 24 23:59:59 2027 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "*.epa.gov"
+      ],
+      [
+        "DNS",
+        "epa.gov"
+      ],
+      [
+        "DNS",
+        "www.epa.gov"
+      ],
+      [
+        "DNS",
+        "espanol.epa.gov"
+      ],
+      [
+        "DNS",
+        "origin-aws-www.epa.gov"
+      ],
+      [
+        "DNS",
+        "origin-aws-espanol.epa.gov"
+      ]
+    ],
+    "OCSP": [
+      "http://ocsp.digicert.com"
+    ],
+    "caIssuers": [
+      "http://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt"
+    ],
+    "crlDistributionPoints": [
+      "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl",
+      "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl"
+    ]
+  }
+}

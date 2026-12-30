@@ -1,0 +1,9 @@
+Bag-Count: 4 of 4
+Bag-Group-Identifier: epa-archive
+Bag-Software-Agent: bagit.py v1.9.0 <https://github.com/LibraryOfCongress/bagit-python>
+Bagging-Date: 2026-12-22
+Contact-Email: lil@law.harvard.edu
+External-Description: Capture of the EPA Archive, including page resources, pages linked from within the archive, and pages identified from other sources: WACZs of WARCs captured from www3.epa.gov
+External-Identifier: www3.epa.gov
+Payload-Oxum: 38801799345.22
+Source-Organization: Library Innovation Lab

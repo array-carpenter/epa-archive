@@ -1,0 +1,172 @@
+{
+  "host": "emp.epa.gov",
+  "observed_at": "2026-11-07T19:31:44+00:00",
+  "resolved_addresses": [
+    "134.67.21.61"
+  ],
+  "connected_address": "134.67.21.61",
+  "tls_version": "TLSv1.2",
+  "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
+  "certificate": {
+    "subject": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "stateOrProvinceName",
+          "North Carolina"
+        ]
+      ],
+      [
+        [
+          "localityName",
+          "Durham"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Environmental Protection Agency"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "epa.gov"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "DigiCert Inc"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+        ]
+      ]
+    ],
+    "version": 3,
+    "serialNumber": "0619C33326291661E3B2F9AD4B3EEB14",
+    "notBefore": "Jun  3 00:00:00 2026 GMT",
+    "notAfter": "Dec 18 23:59:59 2026 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "epa.gov"
+      ],
+      [
+        "DNS",
+        "*.epa.gov"
+      ],
+      [
+        "DNS",
+        "ordsextproxy.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamweb11gdev.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamweb11gdevint.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebdev1.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebdevint1.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamweb11gpatch.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamweb11gpatchint.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebpatch1.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebpatchint1.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamweb11gstg.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamweb11gstgint.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebstg1.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebstg2.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebstgint1.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebstgint2.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamweb11gprd.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamweb11gprdint.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebprd1.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebprd2.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebprdint1.epa.gov"
+      ],
+      [
+        "DNS",
+        "wamwebprdint2.epa.gov"
+      ]
+    ],
+    "OCSP": [
+      "http://ocsp.digicert.com"
+    ],
+    "caIssuers": [
+      "http://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt"
+    ],
+    "crlDistributionPoints": [
+      "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl",
+      "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl"
+    ]
+  }
+}

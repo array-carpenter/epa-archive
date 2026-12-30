@@ -1,0 +1,92 @@
+{
+  "host": "enviroatlas.epa.gov",
+  "observed_at": "2026-11-07T19:31:45+00:00",
+  "resolved_addresses": [
+    "161.80.73.12"
+  ],
+  "connected_address": "161.80.73.12",
+  "tls_version": "TLSv1.2",
+  "cipher": "ECDHE-RSA-AES128-GCM-SHA256",
+  "certificate": {
+    "subject": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "stateOrProvinceName",
+          "District of Columbia"
+        ]
+      ],
+      [
+        [
+          "localityName",
+          "Washington"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Environmental Protection Agency"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "*.epa.gov"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "DigiCert Inc"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+        ]
+      ]
+    ],
+    "version": 3,
+    "serialNumber": "0A0C74E7F259F2582D25DF92E8CC7F6F",
+    "notBefore": "Oct 13 00:00:00 2026 GMT",
+    "notAfter": "Apr 24 23:59:59 2027 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "*.epa.gov"
+      ],
+      [
+        "DNS",
+        "epa.gov"
+      ],
+      [
+        "DNS",
+        "awseatlas.epa.gov"
+      ]
+    ],
+    "OCSP": [
+      "http://ocsp.digicert.com"
+    ],
+    "caIssuers": [
+      "http://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt"
+    ],
+    "crlDistributionPoints": [
+      "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl",
+      "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "host": "enviroflash.epa.gov",
+  "observed_at": "2026-11-07T19:31:45+00:00",
+  "resolved_addresses": [
+    "204.47.253.13"
+  ],
+  "connected_address": "204.47.253.13",
+  "tls_version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "certificate": {
+    "subject": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "stateOrProvinceName",
+          "District of Columbia"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Environmental Protection Agency"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "*.epa.gov"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Network Solutions L.L.C."
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "Network Solutions RSA OV SSL CA 3"
+        ]
+      ]
+    ],
+    "version": 3,
+    "serialNumber": "8EF1B602F294C8B16ED9D33A97751CE1",
+    "notBefore": "Mar  3 00:00:00 2026 GMT",
+    "notAfter": "Apr  3 23:59:59 2027 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "*.epa.gov"
+      ],
+      [
+        "DNS",
+        "epa.gov"
+      ]
+    ],
+    "OCSP": [
+      "http://ocsp.netsolssl.com"
+    ],
+    "caIssuers": [
+      "http://crt.netsolssl.com/NetworkSolutionsRSAOVSSLCA3.crt"
+    ],
+    "crlDistributionPoints": [
+      "http://crl.netsolssl.com/NetworkSolutionsRSAOVSSLCA3.crl"
+    ]
+  }
+}

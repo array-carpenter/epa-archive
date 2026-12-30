@@ -1,0 +1,120 @@
+{
+  "host": "yosemite.epa.gov",
+  "observed_at": "2026-10-29T22:24:48+00:00",
+  "resolved_addresses": [
+    "134.67.21.19"
+  ],
+  "connected_address": "134.67.21.19",
+  "tls_version": "TLSv1.2",
+  "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
+  "certificate": {
+    "subject": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "stateOrProvinceName",
+          "District of Columbia"
+        ]
+      ],
+      [
+        [
+          "localityName",
+          "Washington"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Environmental Protection Agency"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "*.epa.gov"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "DigiCert Inc"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+        ]
+      ]
+    ],
+    "version": 3,
+    "serialNumber": "04726C8DDE5A03B4C4B25095D30DA534",
+    "notBefore": "Oct 21 00:00:00 2026 GMT",
+    "notAfter": "Apr 24 23:59:59 2027 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "*.epa.gov"
+      ],
+      [
+        "DNS",
+        "epa.gov"
+      ],
+      [
+        "DNS",
+        "pinter01.epa.gov"
+      ],
+      [
+        "DNS",
+        "pinter02.epa.gov"
+      ],
+      [
+        "DNS",
+        "pintra51.epa.gov"
+      ],
+      [
+        "DNS",
+        "yosemite.epa.gov"
+      ],
+      [
+        "DNS",
+        "epahub4.epa.gov"
+      ],
+      [
+        "DNS",
+        "epadcutil31.epa.gov"
+      ],
+      [
+        "DNS",
+        "honda.epa.gov"
+      ],
+      [
+        "DNS",
+        "kawasaki.epa.gov"
+      ]
+    ],
+    "OCSP": [
+      "http://ocsp.digicert.com"
+    ],
+    "caIssuers": [
+      "http://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt"
+    ],
+    "crlDistributionPoints": [
+      "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl",
+      "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl"
+    ]
+  }
+}
