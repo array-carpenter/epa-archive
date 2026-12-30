@@ -68,7 +68,8 @@ This joins the parts and checks the SHA-256. Open the `.wacz` file in [ReplayWeb
 
 ## Rebuild
 
-    python3 scripts/mirror.py OWNER/epa-archive WORKDIR [KEEPDIR]
+    python3 scripts/mirror.py OWNER/epa-archive WORKDIR
+    scripts/save_local.sh DIR
     uv run scripts/build_parquet.py documents.jsonl.gz OUTDIR
 
-`mirror.py` can be stopped and rerun. It does not upload finished parts again.
+`mirror.py` can be stopped and rerun. It does not upload finished parts again. `save_local.sh` downloads the full WACZ files to a drive and checks the SHA-256 of each file.
