@@ -10,8 +10,8 @@ from pathlib import Path
 
 BASE = "https://data.source.coop/harvard-lil/epa-archive/"
 PART = 1024**3
-WORKERS = 3
-MIN_FREE = 5 * 1024**3
+WORKERS = 2
+MIN_FREE = 3 * 1024**3
 ROOT = Path(__file__).resolve().parent.parent
 REPO, WORK = sys.argv[1], Path(sys.argv[2])
 DONE = ROOT / "manifests" / "parts.csv"
