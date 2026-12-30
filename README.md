@@ -20,4 +20,4 @@ Open the restored `.wacz` file in [ReplayWeb.page](https://replayweb.page/). Res
 
 ## Resume the copy
 
-    python3 scripts/mirror.py OWNER/epa-archive-mirror /tmp/epa-parts
+    python3 scripts/mirror.py OWNER/epa-archive /tmp/epa-parts
