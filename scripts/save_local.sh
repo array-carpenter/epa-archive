@@ -16,7 +16,9 @@ while IFS=, read -r path size want; do
       n=$((n + 1))
       [ "$n" -le 30 ] || break
       curl -sSf --connect-timeout 30 --speed-limit 1000 --speed-time 300 -A archive-mirror/1.0 \
-        -C - -o "$dir/$name.partial" "$base/$path" < /dev/null || sleep 15
+        -r "$have-" "$base/$path" < /dev/null | dd obs=16m >> "$dir/$name.partial" 2>/dev/null
+      now=$(stat -f %z "$dir/$name.partial" 2>/dev/null || echo 0)
+      [ "$now" -ge "$size" ] || sleep 10
     done
     file=$dir/$name.partial
   else
