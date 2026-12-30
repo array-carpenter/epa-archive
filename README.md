@@ -9,6 +9,7 @@ The source is the [EPA Archive Mirror](https://source.coop/harvard-lil/epa-archi
 - Releases: one release per WACZ file, split into parts of up to 1 GiB. `documents.jsonl.gz` is the search index from the mirror.
 - `manifests/files.csv`: path, size and published SHA-256 of each file. The search index has no published checksum.
 - `manifests/parts.csv`: path, part name, size and SHA-256 of each uploaded part. A file is listed after all of its parts are uploaded and its checksum matches.
+- `manifests/sitemap-urls-2026-12-29.txt.gz`: the 75,509 URLs in the archive.epa.gov sitemaps on that date. All of them appear in the WACZ indexes. Two were captured as errors, and they also return errors on the live site.
 - `source/`: the mirror's README, bag manifests, signatures and host certificates.
 
 ## Restore
