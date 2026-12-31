@@ -1,6 +1,6 @@
 # EPA web archive
 
-A private copy of archive.epa.gov and the pages it links to on www3.epa.gov, www.epa.gov and other EPA subdomains. The EPA announced that archive.epa.gov will be retired on December 31, 2026.
+A copy of archive.epa.gov and the pages it links to on www3.epa.gov, www.epa.gov and other EPA subdomains. The EPA announced that archive.epa.gov will be retired on December 31, 2026.
 
 The source is the [EPA Archive Mirror](https://source.coop/harvard-lil/epa-archive/) from the Harvard Library Innovation Lab, captured October to December 2026. Its README reports 345,455 files and 267.9 GB uncompressed. The current EPA website and its live databases are outside its scope.
 
